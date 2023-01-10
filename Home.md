@@ -1,1 +1,1 @@
-Welcome to the Ho.L.O wiki!
+This is a project made for my personal passion project. I had 4 weeks for this project. I wanted to make a hologram set up where a teacher could change and add more content to the system. The setup: A teacher would have the hologram somewhere and have a beamer projecting extra information about the hologram. On an Ipad they would be able to change the hologram and content projected by the beamer.
