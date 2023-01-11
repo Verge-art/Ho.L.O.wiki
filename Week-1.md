@@ -10,3 +10,8 @@ From all of these types, the third one came out the best so I decided to go ahea
 
 ## Research hologram prism
 Before I started just making and ordering the installation I did some research on what materials could be used. I finally decided to go with plexiglass. It is cheaper, lighter, and easier to use than glass. I found a place where I could order the plexiglass in the exact shape and measurement I wanted.
+
+## Backend testing
+I started testing if the backend would work. So I started by adding a strapi backend to my socket server testing demo. Once it was installed I continued to set up the socket connections between the pages. To make sure I could use the API I found earlier I opened the documentation and tried to get it to work. If I wanted to have access to downloading the 3D models I needed to request an 0AUTH token. In this documentation I also found a way to convert the response I got from Sketchfab into 3D models in ThreeJS. This would come in hand later on in this project.
+
+
