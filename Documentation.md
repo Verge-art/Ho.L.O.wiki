@@ -16,3 +16,11 @@ Choosing materials: https://www.instructables.com/Reflective-Prism/#:~:text=The%
 Api 1: https://sketchfab.com/developers/viewer
 
 Api 2: https://docs.api.turbosquid.com/
+
+## Request & documentation Sketchfab API
+Request documentation: https://sketchfab.com/developers/oauth
+
+Request: https://help.sketchfab.com/hc/en-us/requests/95165
+
+Documentation: https://sketchfab.com/developers/download-api/downloading-models/javascript
+
