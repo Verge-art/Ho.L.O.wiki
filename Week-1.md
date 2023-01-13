@@ -12,9 +12,10 @@ From all of these types, the third one came out the best so I decided to go ahea
 Before I started just making and ordering the installation I did some research on what materials could be used. I finally decided to go with plexiglass. It is cheaper, lighter, and easier to use than glass. I found a place where I could order the plexiglass in the exact shape and measurement I wanted.
 
 ## Backend testing
-I started testing if the backend would work. So I started by adding a strapi backend to my socket server testing demo. I set up the basics and added a new collection type. This collection type contained a name, description, content and image. The content and image were both for the beamer page. Once it was installed I continued to set up the socket connections between the pages. 
+I started testing if the backend would work. So I started by adding a strapi backend to my socket server testing demo. I set up the basics and added a new collection type. This collection type contained a name, description, content, and image. The content and image were both for the beamer page. Once it was installed I continued to set up the socket connections between the pages. 
 
 ## API testing
-To make sure I could use the API I found earlier I opened the documentation and tried to get it to work. If I wanted to have access to downloading the 3D models I needed to request an 0AUTH token. In this documentation I also found a way to convert the response I got from Sketchfab into 3D models in ThreeJS. This would come in hand later on in this project.
+To make sure I could use the API I found earlier I opened the documentation and tried to get it to work. If I wanted to have access to downloading the 3D models I needed to request an 0AUTH token. In this documentation, I also found a way to convert the response I got from Sketchfab into 3D models in ThreeJS. This would come in handy later on in this project.
 
-
+## APP authorization
+In order to use the API credentials I got from sketchfab I needed to make it so that a user could log in to their sketchfab account and authorize my application. Once authorized I would get a 0Auth token which I could use to download and access the models.
