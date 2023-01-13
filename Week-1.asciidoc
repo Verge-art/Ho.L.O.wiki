@@ -19,3 +19,6 @@ To make sure I could use the API I found earlier I opened the documentation and 
 
 ## APP authorization
 In order to use the API credentials I got from sketchfab I needed to make it so that a user could log in to their sketchfab account and authorize my application. Once authorized I would get a 0Auth token which I could use to download and access the models.
+
+## Meeting with coach 
+During this meeting, I explained everything I had already done this week and we talked about what other things could be interesting to optimize. He suggested using a slide API to make it more manageable for the user to add and change slides connected to a hologram.
