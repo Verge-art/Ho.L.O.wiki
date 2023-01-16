@@ -10,6 +10,8 @@ Type 4: https://www.youtube.com/watch?v=5IszBMYJ5Ks https://www.youtube.com/watc
 ## Research Hologram prism
 Ordering: https://kunststofplaten.be/product/plexiglas-helder-xt-2-mm/
 
+Collect: https://www.hubo.be/nl/p/scala-acrylaat-plaat-100x50-cm-3mm-kristal/815489/
+
 Choosing materials: https://www.instructables.com/Reflective-Prism/#:~:text=The%20first%20is%20a%20transparent,use%20material%20is%20acrylic%20plexiglass.
 
 ## Research 3D objects API
