@@ -32,5 +32,8 @@ Loo, J. V. (2020, April 3). Redirect_uri - what should this contain? Genesys Clo
 
 Sketchfab. (2022, May 17). OAuth login - developers. Sketchfab. Retrieved January 16, 2023, from https://sketchfab.com/developers/oauth#implement-password 
 
+## Slides beamer
+https://www.npmjs.com/package/reveal.js/v/4.0.2
 
+https://revealjs.com/
 
