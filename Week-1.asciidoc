@@ -22,3 +22,6 @@ In order to use the API credentials I got from sketchfab I needed to make it so 
 
 ## Meeting with coach 
 During this meeting, I explained everything I had already done this week and we talked about what other things could be interesting to optimize. He suggested using a slide API to make it more manageable for the user to add and change slides connected to a hologram.
+
+## Authorization Sketchfab and login
+I started the weekend by researching how I could authorize or log in a user with their Sketchfab account. I found some documentation for this and implemented the code into my application. Unfortunately, it did not work immediately, so I had to do some more research and bug fixing. This would prove to be harder than I thought since I would be stuck for the next weekend on this topic.
