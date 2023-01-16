@@ -24,3 +24,11 @@ Request: https://help.sketchfab.com/hc/en-us/requests/95165
 
 Documentation: https://sketchfab.com/developers/download-api/downloading-models/javascript
 
+## Authorization Sketchfab user
+
+Loo, J. V. (2020, April 3). Redirect_uri - what should this contain? Genesys Cloud Developer Forum. Retrieved January 15, 2023, from https://developer.genesys.cloud/forum/t/redirect-uri-what-should-this-contain/7471/2 
+
+Sketchfab. (2022, May 17). OAuth login - developers. Sketchfab. Retrieved January 16, 2023, from https://sketchfab.com/developers/oauth#implement-password 
+
+
+
