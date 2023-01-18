@@ -18,8 +18,10 @@ About an hour after my request I got a new confirmation that my grant-type had c
 
 ## Reading Zip file and converting code
 I had a look at all the possible ways on how I could read zip files online without downloading the file. Sketchfab suggested, as I said before, to use zip.js but I had quite the trouble with finding on how I could convert this code into some code I could use. This was written in an older version of javascript and used a lot of custom functions that were renamed and changed. Overall I had it very difficult to figure out where to start. After a little while I started to look for other solutions on how I could solve the problem. I watched some youtube videos but none where what I wanted to do. Until I found a video where he used a package to make an online zipreader. I researched the package a bit and found their documentation on how to unzip an extern file with their package. But again it was written in old javascript. New technology has brought us some tools and it would be a shame to not use it, so I gave the code to open ai and asked it to convert it to latest version of javascript and change the http.get (old version of fetch) to fetch. I copied the code from the ai and pasted it and it worked.
+
 Before:
 <img width="672" alt="Screenshot 2023-01-18 at 23 15 30" src="https://user-images.githubusercontent.com/91010943/213312202-9bb20938-4232-4d21-a7bd-e68cc133f564.png">
+
 After:
 <img width="413" alt="Screenshot 2023-01-18 at 23 15 38" src="https://user-images.githubusercontent.com/91010943/213312209-45679fb3-a676-4cdf-9536-8a42483c9cca.png">
 
