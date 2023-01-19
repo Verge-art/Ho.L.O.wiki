@@ -28,4 +28,13 @@ After:
 <img width="413" alt="Screenshot 2023-01-18 at 23 15 38" src="https://user-images.githubusercontent.com/91010943/213312209-45679fb3-a676-4cdf-9536-8a42483c9cca.png">
 
 ## Displaying model
-Now that I got the unzipped file from sketchfab all I had to do was give it to three.js, but as you would think this was not this easy. I went online and found a site that helped me with converting the file to a readable format for three.js. I lost a lot of time on trying to convert and show this object on the screen. Once I was able to show the object on to the screen I noticed a few things. One, there were no controls and second, it was dark. So to solve this I remembered we used orbitcontrols before and implemented that and added a hemispherelight to give it light.
+Now that I got the unzipped file from sketchfab all I had to do was give it to three.js, but as you would think this was not this easy. I went online and found a site that helped me with converting the file to a readable format for three.js. I lost a lot of time trying to convert and show this object on the screen. Once I was able to show the object on the screen I noticed a few things. One, there were no controls and second, it was dark. So to solve this I remembered we used orbit controls before and implemented that and added a hemisphere light to give it light.
+
+## Account
+Now that a hologram could be shown I went ahead and started working on the backend. To start off I made an account page where a user could find their sketchfab account details. Their username, email, and connected socials were all imported from the sketchfab account.
+
+## Model sets
+I wanted to add it so that a teacher can select and create his own sets with a library for the models. I started to work on the content type, that I prepared in the first week. I made sure that a user could give the set a name, a description, and content for the beamer and that they could select an object. If they saved the set their uid was added to the set so I could know who created what set. To make the flow of all the pages a bit more logical I shifted and moved some functions and added a few dynamic pages. The first thing I did was move the model library from the "ipad" page to the "add" page. Then I made it so that a user would see their sets on their account page. After that, I changed the "ipad" page so that a user could see (and filter) all the sets on that page. 
+
+## editing models and error handling
+Now that you could make sets it was only logical to make your own sets editable. An edit page was made where all the previous set content was shown and could be changed or removed. When I made the add page I had to do some error handling to make sure no empty or incomplete sets would be added. The same error handling I reused on the edit page.
