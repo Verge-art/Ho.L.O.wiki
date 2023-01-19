@@ -38,3 +38,6 @@ I wanted to add it so that a teacher can select and create his own sets with a l
 
 ## editing, detail and error handling
 Now that you could make sets it was only logical to make your own sets editable. An edit page was made where all the previous set content was shown and could be changed or removed. When I made the add page I had to do some error handling to make sure no empty or incomplete sets would be added. The same error handling I reused on the edit page. Before making the add and edit page I also made a detail page. This is a dynamic page where a user could see the details of the selected set. On this detail page, if they are the owner of the set, the edit button would appear so that they can edit it whenever they want.
+
+## Slides beamer
+Since the installation consists of 3 parts and one of these parts is a beamer, I had make sure that there was something to display on this beamer. So I added the possibility for a user to make slides and edit them.
