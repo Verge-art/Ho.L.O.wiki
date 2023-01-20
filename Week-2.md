@@ -47,3 +47,6 @@ In order to give the user the complete experience I made a presenting page. Once
 
 ## public or private
 As an extra bonus, I thought it would be nice for teachers to be able to save the models as private or public. Even though I didn't do anything with it immediately, I envisioned it would be used later.
+
+## Adding content
+Because I want a user to learn and know how everything works without needing my help, I placed content on the how it works page. I also wrote down a setup step-by-step plan on the setup page so that they know what to do. 
