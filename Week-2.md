@@ -45,5 +45,5 @@ Since the installation consists of 3 parts and one of these parts is a beamer, I
 ## Presenting
 In order to give the user the complete experience I made a presenting page. Once this page is opened the connected model is automatically loaded as a hologram and the slides are shown on the presenting page. If a user clicks on a button underneath the slide they want to present, the slide content is sent to the beamer via a socket server. I noticed that when loaded some of the sketchfab models were bigger or smaller or in different places. Instead of fixing the position of each of the models I made it so that a teacher can move the camera around. This was accomplished by linking 3 range inputs with a socket connection to the location of the three.js camera.
 
-# public or private
-As an extra bonus I thought it would be nice for teachers to be able to save the models as private or public. However I didn't do anything with it immediately, I envisioned it would be used later.
+## public or private
+As an extra bonus, I thought it would be nice for teachers to be able to save the models as private or public. Even though I didn't do anything with it immediately, I envisioned it would be used later.
