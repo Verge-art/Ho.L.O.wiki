@@ -50,3 +50,9 @@ As an extra bonus, I thought it would be nice for teachers to be able to save th
 
 ## Adding content
 Because I want a user to learn and know how everything works without needing my help, I placed content on the how it works page. I also wrote down a setup step-by-step plan on the setup page so that they know what to do. 
+
+## meeting with coach
+I showed all the work I had done the last few days and evaluated what next up to do's were more important than the others. He also told me it would be a smart idea to add services to the platform. So when a user switches provider the application would still run, even if one of the providers stopped.
+
+## Components
+First step to accomplishing the setup of services within the platform would be by changing some of the functions to components. The first function I converted to a component was the loading of the user from the connected platform.
