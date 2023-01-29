@@ -17,8 +17,10 @@ The pieces had to be assembled into the right shape. To accomplish this we set u
 ## Testing the hologram
 24 hours after the silicon had been applied I was able to test the hologram prism. In order to test the hologram as I wanted it to be, I had to complete the hologram page. I changed the controls so that the user wasn't able to move around freely but could only zoom in or move up and down a little bit. Then I made the hologram invertible so that when a user wants to make their own prism and did not wish to place the screen upside down or is unable to do so, they still could enjoy the hologram. With all of this done I flipped my screen upside down and placed it onto two cartons to give it some elevation. Then I put the prism underneath and connected the screen to my MacBook.
 
-
+See some testing videos:
 https://user-images.githubusercontent.com/91010943/215342998-b5d0203a-d794-4be8-9a9a-ba449c31d511.MOV
+
+https://user-images.githubusercontent.com/91010943/215344314-1a14f9ef-2a94-4d11-9166-ac45ec62dbc9.mp4
 
 ## Assembling the casing
 I wanted the screen to be upside down so that when reflecting the hologram it would give the best experience. To make the casing I had help from my father since he has done quite a lot of carpentry. He did all the woodwork and cutting while I was designing the platform. He started with a case for the screen so that it would be safe and stay steady so that the hologram would not move. In the casing, he marked down where the cables of the screen would need to fit and then he cut a hole in the top to make the inputs accessible.
