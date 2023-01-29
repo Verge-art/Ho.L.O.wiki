@@ -12,10 +12,10 @@ Everything was marked and measured, so now I went outside to cut the pane. I cut
 ## Assembling the hologram prism
 The pieces had to be assembled into the right shape. To accomplish this we set up a little helping table. We mounted a block of wood and a level to the table at a 90-degree angle so that when assembling the prism we did not have to worry about the right angle. We used the glue to connect the first corner but noticed it was harder than we thought to keep them in the same place while the glue did its work. So we connected the pieces with some painter's tape and glued them. After about 15min, which is way longer than the dry time of 30 seconds, we decided to let it dry for the night and add some see-through silicon on the inside the next day.
 
-![IMG_1230-min](https://user-images.githubusercontent.com/91010943/215352673-6258e3b0-ab02-4ec7-8e5c-61f5617605bc.png)
 ![IMG_1231-min](https://user-images.githubusercontent.com/91010943/215352679-e180312a-509f-4315-b83d-8f9f54623879.png)
 ![IMG_1232-min](https://user-images.githubusercontent.com/91010943/215352684-f7605429-abf1-46b4-a4c5-00242797e4a1.png)
 ![IMG_1234-min](https://user-images.githubusercontent.com/91010943/215352686-c3617190-fb9a-4ccd-b6d8-f5afc088d777.png)
+![IMG_1230-min](https://user-images.githubusercontent.com/91010943/215352673-6258e3b0-ab02-4ec7-8e5c-61f5617605bc.png)
 
 ## Testing the hologram
 24 hours after the silicon had been applied I was able to test the hologram prism. In order to test the hologram as I wanted it to be, I had to complete the hologram page. I changed the controls so that the user wasn't able to move around freely but could only zoom in or move up and down a little bit. Then I made the hologram invertible so that when a user wants to make their own prism and did not wish to place the screen upside down or is unable to do so, they still could enjoy the hologram. With all of this done I flipped my screen upside down and placed it onto two cartons to give it some elevation. Then I put the prism underneath and connected the screen to my MacBook.
@@ -29,12 +29,12 @@ https://user-images.githubusercontent.com/91010943/215344314-1a14f9ef-2a94-4d11-
 I wanted the screen to be upside down so that when reflecting the hologram it would give the best experience. To make the casing I had help from my father since he has done quite a lot of carpentry. He did all the woodwork and cutting while I was designing the platform. He started with a case for the screen so that it would be safe and stay steady so that the hologram would not move. In the casing, he marked down where the cables of the screen would need to fit and then he cut a hole in the top to make the inputs accessible.
 
 ![IMG_1245-min](https://user-images.githubusercontent.com/91010943/215352727-3b5bdc9c-befe-416c-bd4c-77b10b00027e.png)
-![IMG_1246-min](https://user-images.githubusercontent.com/91010943/215352730-2b8415f8-47c6-4793-b9c2-5d027c4314a4.png)
-![IMG_1247-min](https://user-images.githubusercontent.com/91010943/215352733-a2642234-39b4-45fd-a1b6-5365583653b7.png)
 ![IMG_1902-min](https://user-images.githubusercontent.com/91010943/215352887-926dfaca-79df-464d-b4e8-8ec0b5b79521.png)
 ![IMG_1903-min](https://user-images.githubusercontent.com/91010943/215352902-204d9ce0-af90-4090-82bc-987d0540de33.png)
 ![IMG_1904-min](https://user-images.githubusercontent.com/91010943/215352905-325e8da9-5c78-4dfe-a11c-4df22cbc5602.png)
 ![IMG_1905-min](https://user-images.githubusercontent.com/91010943/215352906-14f6e97f-1045-482b-80e8-7810e427a225.png)
+![IMG_1246-min](https://user-images.githubusercontent.com/91010943/215352730-2b8415f8-47c6-4793-b9c2-5d027c4314a4.png)
+![IMG_1247-min](https://user-images.githubusercontent.com/91010943/215352733-a2642234-39b4-45fd-a1b6-5365583653b7.png)
 
 ## Combining casing with hologram
 In order to make the hologram complete we had to make a place where the prism would stay steady and be easy to take off for transport. So with a slightly sloped square plate in the middle, the hologram could fit easily on top of that. We determined a height at which the hologram effect was best while still having a relative height to see the hologram more easily.
