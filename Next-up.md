@@ -1,0 +1,2 @@
+## Further development
+Next thing I would change is setting everything online and making the fetch calls from the strapi backend to the platform authenticated. This would make some things connect smoother (other devices) and would make the platform more secure.
